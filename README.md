@@ -1,6 +1,3 @@
-# asl-non-manual-marker-research
-
-
 # ASL Non-Manual Marker Research
 
 ## 1. Overview
